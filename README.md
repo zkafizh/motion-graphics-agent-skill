@@ -219,11 +219,12 @@ No credentials, keys or tokens are stored in this repository. The scripts only t
 
 ## License
 
-MIT for the original code and documentation — see [`LICENSE`](LICENSE).
+MIT for the original code and documentation — see [`LICENSE`](LICENSE) and the third-party
+[`NOTICE`](NOTICE.md).
 
 **Not included, on purpose:** the reference film's voice-over (a third-party TTS performance), its music
 stem, and the bundled fonts. The demo's artwork and its synthesised bed are original and MIT-licensed.
-See [`assets/README.md`](assets/README.md) for the asset audit.
+See [`assets/README.md`](assets/README.md) for the per-asset audit.
 
 ## Credits
 

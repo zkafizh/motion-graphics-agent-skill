@@ -68,4 +68,5 @@ engines/remotion: parameterise TopBar brand — the demo shipped the reel's bran
 
 ## Licence
 
-By contributing you agree your contribution is licensed under MIT (see `LICENSE`).
+By contributing you agree your contribution is licensed under MIT (see `LICENSE`); third-party
+material is tracked in `NOTICE.md` and `assets/README.md`.
